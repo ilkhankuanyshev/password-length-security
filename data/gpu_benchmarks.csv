@@ -1,0 +1,6 @@
+scheme,gpu_hashes_per_sec,source
+NTLM,2.885e11,hashcat v6.2.6 RTX 4090 (-m 1000)
+MD5,1.641e11,hashcat v6.2.6 RTX 4090 (-m 0)
+SHA-256,2.1976e10,hashcat v6.2.6 RTX 4090 (-m 1400)
+bcrypt-5,1.84e5,hashcat v6.2.6 RTX 4090 (-m 3200, 32 iterations)
+bcrypt-12,1.4375e3,scaled from bcrypt-5 by 2^-7

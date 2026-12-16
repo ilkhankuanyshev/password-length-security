@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrr}
+\toprule
+Policy & $|\Sigma|$ & $L$ & $H$ (bits) & MD5 & bcrypt-12 \\
+\midrule
+8 digits & 10 & 8 & 26.6 & 304.7 us & 9.7 h \\
+8 lowercase (NIST MFA) & 26 & 8 & 37.6 & 636.3 ms & 2.3 yr \\
+8 LUDS (legacy) & 95 & 8 & 52.6 & 5.6 h & 7.3e+04 yr \\
+12 lowercase & 26 & 12 & 56.4 & 3.4 d & 1.1e+06 yr \\
+15 lowercase (NIST) & 26 & 15 & 70.5 & 162.1 yr & 1.8e+10 yr \\
+16 alphanumeric & 62 & 16 & 95.3 & 4.6e+09 yr & 5.3e+17 yr \\
+5-word passphrase & 7776 & 5 & 64.6 & 2.7 yr & 3.1e+08 yr \\
+\bottomrule
+\end{tabular}
