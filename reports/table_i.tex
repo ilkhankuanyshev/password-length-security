@@ -1,0 +1,13 @@
+\begin{tabular}{llrrr}
+\toprule
+Scheme & Parameters & CPU (H/s), mean $\pm$ s.d. & GPU (H/s) & Ratio \\
+\midrule
+NTLM & - & --- & $2.88\times10^{11}$ & --- \\
+MD5 & - & $2.52\times10^{6} \pm 3.02\times10^{4}$ & $1.64\times10^{11}$ & $6.52\times10^{4}$ \\
+SHA-256 & - & $2.80\times10^{6} \pm 2.75\times10^{4}$ & $2.20\times10^{10}$ & $7.85\times10^{3}$ \\
+bcrypt-5 & cost 5 & $537 \pm 4.45$ & $1.84\times10^{5}$ & $343$ \\
+bcrypt-12 & cost 12 & $4.33 \pm 0.0146$ & $1.44\times10^{3}$$^{\dagger}$ & $332$ \\
+Argon2id & t=2, m=19 MiB, p=1 & $55.7 \pm 1.55$ & --- & --- \\
+\bottomrule
+\end{tabular}
+% dagger: extrapolated from the cost-5 benchmark by 2^-7

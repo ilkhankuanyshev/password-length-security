@@ -1,0 +1,6 @@
+hash,digits_1yr,digits_100yr,digits_100yr_p1pct,lowercase_1yr,lowercase_100yr,lowercase_100yr_p1pct,alphanumeric_1yr,alphanumeric_100yr,alphanumeric_100yr_p1pct,printable_1yr,printable_100yr,printable_100yr_p1pct
+NTLM,21,23,24,15,16,17,12,13,14,11,12,13
+MD5,20,22,24,15,16,17,12,13,14,11,12,12
+SHA-256,20,22,23,14,15,17,11,12,13,10,11,12
+bcrypt-5,14,16,18,10,12,13,8,9,10,8,9,9
+bcrypt-12,12,14,16,9,10,11,7,8,9,6,8,8

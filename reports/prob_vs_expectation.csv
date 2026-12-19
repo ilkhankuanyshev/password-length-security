@@ -1,0 +1,9 @@
+hash,alphabet,L_expectation,L_prob_1pct
+MD5,digits,22,24
+MD5,lowercase,16,17
+MD5,alphanumeric,13,14
+MD5,printable,12,12
+bcrypt-12,digits,14,16
+bcrypt-12,lowercase,10,11
+bcrypt-12,alphanumeric,8,9
+bcrypt-12,printable,8,8

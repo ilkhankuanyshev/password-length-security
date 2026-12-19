@@ -1,0 +1,5 @@
+k_devices,digits_Lstar,lowercase_Lstar,alphanumeric_Lstar,printable_Lstar
+1,22,15,12,11
+8,22,16,13,12
+100,24,17,13,12
+10000,26,18,14,13

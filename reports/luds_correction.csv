@@ -1,0 +1,2 @@
+length,full_keyspace,full_bits,full_md5_1gpu,compliant_keyspace,compliant_fraction_pct,compliant_bits,compliant_md5_1gpu,factor_12lower_over_full,factor_12lower_over_compliant
+8,6634204312890625,52.6,5.6 h,3025989069143040,45.6,51.4,2.6 h,14.4,31.5
