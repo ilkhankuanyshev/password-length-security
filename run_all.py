@@ -5,7 +5,10 @@
 
 Outputs:
     data/e1_throughput.csv, e2_validation.csv, e3_projection.csv
+    reports/environment.md
     reports/tables/table_i|ii|iii.csv and .tex
+    reports/tables/per_config_errors.csv, luds_correction.csv,
+        prob_vs_expectation.csv, k_sensitivity.csv
     reports/figures/fig2|fig3|fig4 .pdf/.png
 """
 import argparse
@@ -18,10 +21,13 @@ sys.path.insert(0, os.path.join(HERE, "src"))
 import e1_throughput
 import e2_validation
 import e3_projection
+import e4_statistics
+import environment
 import figures
 import tables
 
 DATA = os.path.join(HERE, "data")
+REPORTS = os.path.join(HERE, "reports")
 TABLES = os.path.join(HERE, "reports", "tables")
 FIGS = os.path.join(HERE, "reports", "figures")
 
@@ -44,13 +50,19 @@ def main():
     print("\n[E3] projecting crack times and building tables ...")
     e3_projection.run(DATA)
 
+    print("\n[E4] statistical reporting (per-config, regression, LUDS, k) ...")
+    e4_statistics.run(DATA, TABLES)
+
+    print("\n[env] capturing run environment ...")
+    environment.run(os.path.join(REPORTS, "environment.md"))
+
     print("\n[tables] rendering LaTeX fragments ...")
     tables.run(DATA, TABLES)
 
     print("\n[figures] rendering PDF/PNG ...")
     figures.run(DATA, FIGS)
 
-    print("\nDone. See data/, reports/tables/ and reports/figures/.")
+    print("\nDone. See data/, reports/ and reports/tables|figures/.")
 
 
 if __name__ == "__main__":
