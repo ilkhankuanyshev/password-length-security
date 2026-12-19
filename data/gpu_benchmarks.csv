@@ -1,6 +1,6 @@
-scheme,gpu_hashes_per_sec,source
-NTLM,2.885e11,hashcat v6.2.6 RTX 4090 (-m 1000)
-MD5,1.641e11,hashcat v6.2.6 RTX 4090 (-m 0)
-SHA-256,2.1976e10,hashcat v6.2.6 RTX 4090 (-m 1400)
-bcrypt-5,1.84e5,hashcat v6.2.6 RTX 4090 (-m 3200, 32 iterations)
-bcrypt-12,1.4375e3,scaled from bcrypt-5 by 2^-7
+scheme,gpu_hashes_per_sec,hashcat_mode,kind,source
+NTLM,2.885e11,1000,published,hashcat v6.2.6 benchmark on one RTX 4090 (NVIDIA driver 522.25; CUDA 11.8; Oct 2022) - 288.5 GH/s
+MD5,1.641e11,0,published,hashcat v6.2.6 benchmark on one RTX 4090 - 164.1 GH/s
+SHA-256,2.1976e10,1400,published,hashcat v6.2.6 benchmark on one RTX 4090 - 21975.5 MH/s
+bcrypt-5,1.84e5,3200,published,hashcat v6.2.6 benchmark on one RTX 4090 - 184.0 kH/s at 32 iterations (cost 5)
+bcrypt-12,1.4375e3,3200,extrapolated,cost-5 rate scaled by 2^-7 (each cost increment doubles the work); NOT benchmarked
